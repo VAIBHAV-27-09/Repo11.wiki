@@ -4,5 +4,5 @@
 bye
 
 
-|# st no.|name|usn|
+|st no.|name|usn|
 |------|----|---|
